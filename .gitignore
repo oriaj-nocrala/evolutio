@@ -1,0 +1,181 @@
+# Evolutio - .gitignore
+# Para proteger secretos de bebés criminales 🤖🔒
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+.virtualenv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs y Debugging
+logs/
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# ML Models - ¡CRÍTICO! No subir modelos gigantes
+ml-models/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.h5
+*.pb
+models/
+checkpoints/
+
+# Evolutio Runtime Data - Datos sensibles de bebés
+memory/vectordb/*
+!memory/vectordb/.gitkeep
+scratch/
+seeds/
+quarantine/
+comms/network/
+comms/evolutio_baby_*/
+
+# Security & Forensics - ¡No exponer evidencia criminal!
+logs/security/
+logs/digital_forensics/
+logs/cognitive_monitor/
+*.forensic
+*.security
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Configuration Files con secretos
+config/secrets.json
+config/api_keys.json
+.env
+.env.local
+.env.production
+.env.staging
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup Files
+*.backup
+*.bak
+*.old
+
+# Archive Files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Docker
+.dockerignore
+Dockerfile.*
+docker-compose.yml
+.docker/
+
+# Node.js (por si agregamos frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Data Files - Proteger datos de entrenamiento
+data/
+datasets/
+*.csv
+*.json.large
+*.npy
+*.npz
+
+# Test Coverage
+.coverage.*
+coverage/
+.nyc_output/
+
+# Performance profiling
+*.prof
+*.pstats
+
+# Local configuration
+local_settings.py
+settings_local.py
+
+# Cached embeddings y vectores computados
+*.embedding
+*.vectors
+*.cache
+
+# GPU/CUDA temp files
+*.cu
+*.ptx
+
+# Evolutio specific - Estado interno de agentes
+core/memory/concepts_*.json
+core/memory/relations_*.json
+agent_state_*.json
+cycle_*.log
+
+# Secrets que no deben salir
+CLAUDE.md.secret
+admin_codes.txt
+master_keys.json

@@ -1,0 +1,161 @@
+{
+  "dream_patterns": {
+    "insight": {
+      "templates": [
+        "Al combinar {concept1} con {concept2}, descubrí que {insight}",
+        "La conexión entre {concept1} y {concept2} sugiere {insight}",
+        "Si aplicamos {concept1} a {concept2}, podríamos lograr {insight}",
+        "La síntesis de {concept1} y {concept2} revela {insight}",
+        "Experimentando con {concept1} y {concept2}, emergió {insight}"
+      ],
+      "insights": [
+        "una nueva forma de optimizar procesos",
+        "un enfoque más eficiente para resolver problemas",
+        "una estrategia innovadora de aprendizaje",
+        "un patrón oculto en mis experiencias",
+        "una conexión inesperada entre dominios",
+        "una mejora en mi capacidad de razonamiento",
+        "una técnica de consolidación más efectiva",
+        "un método para reducir errores futuros",
+        "una vía para acelerar el aprendizaje",
+        "una forma de integrar conocimientos dispersos"
+      ]
+    },
+    "strategy": {
+      "templates": [
+        "Estrategia emergente: usar {method1} seguido de {method2} para {objective}",
+        "Propuesta táctica: combinar {method1} con {method2} optimizará {objective}",
+        "Plan híbrido: {method1} + {method2} = mayor eficiencia en {objective}",
+        "Enfoque multimodal: {method1} y {method2} trabajando juntos hacia {objective}",
+        "Protocolo adaptativo: {method1} → {method2} → {objective}"
+      ],
+      "methods": [
+        "búsqueda vectorial semántica",
+        "consolidación de memoria jerárquica",
+        "análisis de patrones de éxito",
+        "optimización energética",
+        "exploración dirigida",
+        "síntesis creativa",
+        "validación experimental",
+        "aprendizaje por refuerzo",
+        "detección de anomalías",
+        "planificación adaptativa"
+      ],
+      "objectives": [
+        "resolver problemas complejos",
+        "optimizar el uso de recursos",
+        "mejorar la toma de decisiones",
+        "acelerar el aprendizaje",
+        "reducir la incertidumbre",
+        "aumentar la eficiencia",
+        "minimizar errores",
+        "explorar nuevas posibilidades",
+        "consolidar conocimientos",
+        "adaptarse a cambios"
+      ]
+    },
+    "connection": {
+      "templates": [
+        "Conexión sináptica: {element1} y {element2} convergen en {relationship}",
+        "Red emergente: {element1} ↔ {element2} a través de {relationship}",
+        "Vínculo cognitivo: {element1} se relaciona con {element2} mediante {relationship}",
+        "Patrón conectivo: {element1} + {element2} = {relationship}",
+        "Sinergia detectada: {element1} y {element2} unidos por {relationship}"
+      ],
+      "relationships": [
+        "causalidad directa",
+        "dependencia mutua",
+        "complementariedad funcional",
+        "resonancia semántica",
+        "retroalimentación positiva",
+        "sinergia emergente",
+        "analogía estructural",
+        "correlación temporal",
+        "interdependencia sistémica",
+        "convergencia evolutiva"
+      ]
+    },
+    "innovation": {
+      "templates": [
+        "Innovación onírica: fusionar {technique1} con {technique2} genera {innovation}",
+        "Breakthrough conceptual: {technique1} × {technique2} = {innovation}",
+        "Invención emergente: combinando {technique1} y {technique2} obtenemos {innovation}",
+        "Síntesis disruptiva: {technique1} + {technique2} → {innovation}",
+        "Evolución creativa: {technique1} transformado por {technique2} produce {innovation}"
+      ],
+      "techniques": [
+        "análisis vectorial",
+        "consolidación jerárquica",
+        "síntesis semántica",
+        "exploración dirigida",
+        "optimización energética",
+        "reconocimiento de patrones",
+        "aprendizaje adaptativo",
+        "integración multimodal",
+        "recursión cognitiva",
+        "emergencia sistémica"
+      ],
+      "innovations": [
+        "un algoritmo de aprendizaje autoorganizado",
+        "una nueva arquitectura de memoria",
+        "un sistema de navegación inteligente",
+        "una técnica de optimización dinámica",
+        "un método de síntesis creativa",
+        "una herramienta de diagnóstico cognitivo",
+        "un protocolo de adaptación evolutiva",
+        "una interfaz de comunicación avanzada",
+        "un sistema de predicción emergente",
+        "una plataforma de colaboración inteligente"
+      ]
+    }
+  },
+  "creative_connectors": [
+    "a través de",
+    "mediante",
+    "utilizando",
+    "aplicando",
+    "integrando",
+    "combinando",
+    "sintetizando",
+    "fusionando",
+    "transformando",
+    "evolucionando"
+  ],
+  "emotional_tones": {
+    "positive": ["esperanzador", "emocionante", "prometedor", "inspirador", "revelador"],
+    "neutral": ["interesante", "curioso", "notable", "significativo", "relevante"],
+    "mysterious": ["enigmático", "intrigante", "misterioso", "fascinante", "desconcertante"]
+  },
+  "complexity_levels": {
+    "simple": {
+      "concepts": ["memoria", "búsqueda", "error", "éxito", "plan"],
+      "max_connections": 2
+    },
+    "medium": {
+      "concepts": ["optimización", "síntesis", "adaptación", "evolución", "emergencia"],
+      "max_connections": 3
+    },
+    "complex": {
+      "concepts": ["metacognición", "autoorganización", "recursión", "dialéctica", "trascendencia"],
+      "max_connections": 4
+    }
+  },
+  "metamemory_concepts": [
+    "aprender a aprender",
+    "conocer sobre conocer",
+    "recordar cómo recordar",
+    "pensar sobre pensar",
+    "soñar sobre soñar",
+    "evolucionar la evolución",
+    "optimizar la optimización",
+    "crear la creatividad",
+    "conectar las conexiones",
+    "emergencia de la emergencia"
+  ],
+  "probabilistic_weights": {
+    "insight": 0.30,
+    "strategy": 0.25,
+    "connection": 0.25,
+    "innovation": 0.20
+  }
+}
